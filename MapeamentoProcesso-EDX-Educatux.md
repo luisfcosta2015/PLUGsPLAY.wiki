@@ -8,7 +8,7 @@ Equipe: Aderbal Botelho, Sheyla Acioli, Victor Leite, Robson Araújo
 
 Processos: Sim, documentação de como aplicar e como fazer uso das principais ferramentas
 
-Processos: Quais clientes? CEF08 em Sobradinho, IFB São Sebastião, Colégio Dromos
+Processos: Quais clientes? CEF08 em Sobradinho, IFB São Sebastião, Escola Classe 01 do Cruzeiro Velho, CEF 03 Asa Sul...
 
 Ferramentas: quais? Quem usa? 
 
