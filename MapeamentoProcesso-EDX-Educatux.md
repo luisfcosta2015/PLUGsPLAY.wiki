@@ -1,6 +1,6 @@
 ## 29/05/2018 - Abrindo informações  
 
-Tarefa estimada em 150 pontos: Entender processo atual de acompanhamento e gestão do desenvolvimento de software da ATX
+Tarefa estimada em 150 pontos: Entender processo atual de acompanhamento e gestão do desenvolvimento de software da ETX
 
 Responsável: Aderbal
 
