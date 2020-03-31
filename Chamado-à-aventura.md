@@ -1,1 +1,0 @@
-# Algo impede o nosso Herói na direção de uma busca, uma jornada, uma aventura
