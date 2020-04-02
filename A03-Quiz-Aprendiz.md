@@ -1,6 +1,6 @@
 # Refusal of the Call - 10 minutos
 
-* Executa Bartle Test no computador e recebe a carta/figura do tipo player.
+* Executa [Bartle Test](https://matthewbarr.co.uk/bartle/) no computador e recebe a carta/figura do tipo player.
 * Soma (5 confiança) + (5 credibilidade).
 * Acessa teste via QR Code.
 
