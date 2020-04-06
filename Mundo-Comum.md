@@ -1,1 +1,0 @@
-Conhecemos o Herói em seu mundo cotidiano e ordinário, uma pessoa comum
