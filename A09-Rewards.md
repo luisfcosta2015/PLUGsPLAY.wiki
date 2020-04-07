@@ -1,6 +1,6 @@
-# Reward - 10 minutos
+# Reward - 10 minutes
 
-O Herói conquista sua vitória e o "prêmio".
+The Hero achieves his victory and the "prize".
 
-* entra no grupo do Telegram com o password adquirida na ativação 6.
-* soma (5 créditos).
+* enter the Telegram group with the password acquired in activity 6.
+* sum (5 credits).
