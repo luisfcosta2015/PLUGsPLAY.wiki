@@ -1,19 +1,19 @@
-# Test, Allies, Enemies - 10 minutos
+# Test, Allies, Enemies - 10 minutes
 
-* Herói enfrenta testes que vão qualificá-lo.
-* Executa um teste.
-* Usa a chave para pegar senha Telegram.
-* Recebe "arma mágica" // Dicas/Consulta // Senha para o grupo Telegram.
-* Soma (5 confiança).
+* Hero faces tests that will qualify him.
+* Run a test.
+* Use the key to get Telegram password.
+* Receive "magic weapon" // Tips / Consultation // Password for Telegram group.
+* Sum (5 confidence).
 
-## Ferramentas Disponíveis:
-Vídeos - 10 minutos (5 confiança)
-ou Vídeos Plus - 20 minutos 
+## Available Tools:
+Videos - 10 minutes (5 confidence)
+or Plus Videos - 20 minutes
 
-* Vídeo 3 Apelying Machine Learning to Business Problems (3:49).
-* Vídeo Institucional Técnico (3:2).
-* Vídeo Machine Learning Basics (7:51).
+* Applying Machine Learning to Business Problems [video](https://www.youtube.com/watch?v=6goTYrc_3gc) (3:49).
+* Institutional Technical [video](https://www.youtube.com/watch?v=EGue8EwE3mI) (3: 2).
+* Machine Learning Basics [video](https://www.youtube.com/watch?v=ukzFI9rgwfU) (7:51).
 
-Bônus:
-* Escrever a reflexão na Wikipédia (2 confiança + 2 credibilidade).
-* Gravar a reflexão no vídeo de 1 minuto (2 confiança + 2 credibilidade). 
+Bonus:
+* Write the reflection on Wikipedia (2 trust + 2 credibility).
+* Record the reflection in the 1 minute video (2 confidence + 2 credibility).
