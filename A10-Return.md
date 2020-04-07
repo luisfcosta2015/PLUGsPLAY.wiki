@@ -1,6 +1,6 @@
-# The Road Back - 10 minutos
+# The Road Back - 10 minutes
 
-O Herói inicia a Jornada de Volta.
-* analisa toda a Wikipédia e vídeos gravados.
-* soma (5 crédito) + (5 confiança).
-* instala Telegram.
+The Hero starts the Return Journey.
+* analyzes all Wikipedia and recorded videos.
+* sum (5 credibility) + (5 confidence).
+* installs Telegram.
