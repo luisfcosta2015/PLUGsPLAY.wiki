@@ -1,7 +1,7 @@
-# Approaching The In Most Care - 10 minutos
+# Approaching The In Most Care - 10 minutes
 
-* De posse da "arma mágica" o herói se aproxima do desafio final.
-* Ganha a "chave" para a caverna.
-* Soma (2.5 confiança) + (2.5 credibilidade).
-* Procura (artigo/notícia/ algo sobre a área do conhecimento).
-* Soma (2.5 confiança) + (2.5 credibilidade).
+* With the "magic weapon", the hero approaches the final challenge.
+* Earn the "key" to the cave.
+* Sum (2.5 confidence) + (2.5 credibility).
+* Search (article / news / something about the area of knowledge).
+* Sum (2.5 confidence) + (2.5 credibility).
