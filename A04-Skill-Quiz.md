@@ -1,6 +1,6 @@
 # Meeting the Minor - 10 minutes
 
-* Performs skills test and receives the apprentice hero type card / figure (HA index).
+* Performs skills test and receives the learner hero type card / figure (HA index).
 * Sum (10 confidence).
 
 
