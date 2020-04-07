@@ -1,19 +1,19 @@
-# Ordinary world (mundo comum)
+# Ordinary world
 
-* Acordo/Promessa/ Consentimento
+* Agreement / Promise / Consent
 
-* Aperto de mão (dinâmica) 
+* Handshake (dynamic)
 
-* Soma (1.5 confiança) + (1.5 credibilidade)
+* Sum (1.5 confidence) + (1.5 credibility)
 
-## Ferramentas Disponíveis
+## Tools Available
 
-Se você apostar 10 minutos na Wikipédia você ganha 5 de confiança.
-Se você apostar 10 minutos no vídeo você ganha 5 de confiança.
+If you bet 10 minutes on Wikipedia you gain 5 confidence.
+If you bet 10 minutes on the video you get 5 of confidence.
 
-### Tema: Machine Learning
-Bônus
-* Se escrever na Wikipédia a reação -> 2 confiança + 2 credibilidade
-* Gravar um vídeo de 1 minuto sobre a reação -> 2 confiança + 2 credibilidade
+### Theme: Machine Learning
+Bonus
+* If you write the reaction on Wikipedia -> 2 confidence + 2 credibility
+* Record a 1 minute video about the reaction -> 2 confidence + 2 credibility
 
-Obs: Conteúdo Aprendizagem => Jornada do Héroi (Campbell) 
+Obs: Learning Content => Hero's Day (Campbell)
