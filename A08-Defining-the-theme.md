@@ -1,16 +1,16 @@
-# Ordeal - 10 minutos
+# Ordeal - 10 minutes
 
-* O embate com o protagonista.
-* Usa a chave da caverna.
-* Responde a pergunta.
+* The clash with the protagonist.
+* Use the cave key.
+* Answer the question.
 
-## O que é Machine Learning? 
-(soma 5 confiança).
+## What is Machine Learning?
+(sum 5 confidence).
 
-### Ferramentas Disponíveis:
-* Wikipédia - 10 minutos (5 confiança).
-* Vídeo Aleatório - 10 minutos (5 confiança).
+### Available Tools:
+* Wikipedia - 10 minutes (5 confidence).
+* Random Video - 10 minutes (5 confidence).
 
-Bônus:
-* Escrever na Wikipédia (2 confiança + 2 credibilidade).
-* Gravar vídeo de 1 minuto sobre reação (2 confiança + 2 credibilidade).
+Bonus:
+* Write on Wikipedia (2 confidence + 2 credibility).
+* Record 1 minute video about reaction (2 confidence + 2 credibility).
