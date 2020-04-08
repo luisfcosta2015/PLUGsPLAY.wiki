@@ -6,8 +6,8 @@
 
 ## Tools available:
 
-* Wikipedia - 10 minutes (5 confidence).
-* Video - 10 minutes (5 confidence).
+* [Wikipedia](https://en.wikipedia.org/wiki/Bartle_taxonomy_of_player_types) - 10 minutes (5 confidence).
+* [Video](https://www.youtube.com/watch?v=yxpW2ltDNow&feature=emb_logo) - 10 minutes (5 confidence).
 
 Bonus:
 Write the reaction on Wikipedia (2.5 credibility).
