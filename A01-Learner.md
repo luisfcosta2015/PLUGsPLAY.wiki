@@ -20,4 +20,8 @@ Obs: Learning Content => Hero's Day (Campbell)
 
 [wikipedia](https://en.wikipedia.org/wiki/Hero%27s_journey)
 
+[video](https://www.youtube.com/watch?time_continue=326&v=aGx4IlppSgU&feature=emb_logo)
+
+[video](https://www.youtube.com/watch?time_continue=67&v=8AG4rlGkCRU&feature=emb_logo)
+
 [video](https://www.youtube.com/watch?time_continue=384&v=HRa60PLtnEs&feature=emb_logo)
