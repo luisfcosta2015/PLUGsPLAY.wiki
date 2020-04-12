@@ -2,7 +2,7 @@
 
 * The clash with the protagonist.
 * Use the cave key.
-* Answer the question.
+* Answer the [question](https://docs.google.com/document/d/1OjizwX1XGz3nYsuaH2qRH9CVsBkbiMm2Hhr5TtjgXgM/edit?usp=sharing).
 
 ## What is Machine Learning?
 (sum 5 confidence).
