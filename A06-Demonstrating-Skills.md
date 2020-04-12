@@ -1,7 +1,7 @@
 # Test, Allies, Enemies - 10 minutes
 
 * Hero faces tests that will qualify him.
-* Run a test.
+* Take a [test](https://docs.google.com/document/d/1pZfeYSKH5UhT2lD1A1UMxqf6WiwvtH6K5oB3HW8ae48/edit?usp=sharing).
 * Use the key to get Telegram password.
 * Receive "magic weapon" // Tips / Consultation // Password for Telegram group.
 * Sum (5 confidence).
