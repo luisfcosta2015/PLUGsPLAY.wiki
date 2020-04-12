@@ -8,7 +8,7 @@
 (sum 5 confidence).
 
 ### Available Tools:
-* Wikipedia - 10 minutes (5 confidence).
+* [Wikipedia](https://en.wikipedia.org/wiki/Machine_learning) - 10 minutes (5 confidence).
 * Random Video - 10 minutes (5 confidence).
 
 Bonus:
