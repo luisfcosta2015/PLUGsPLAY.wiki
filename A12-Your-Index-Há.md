@@ -2,7 +2,7 @@
 
 The Hero emerges from the underworld with the magic solution, elixir.
 
-* Receives final report with the Day and the permanent status of the HA index in the knowledge area.
+* Receives final report with the Journey and the permanent status of the HA index in the knowledge area.
 * The Há Index is visible to everyone in the Telegram group.
 * Adds 5 credibility points.
 * Receives final instructions with 10 principles of self-regulation of learning.
