@@ -17,6 +17,6 @@ The Hero emerges from the underworld with the magic solution, elixir.
 8. Practice activities for the progress of mastery in the area of knowledge;
 9. Practice activities for the progress of heroism in the area of knowledge;
 10.Become a Learner Hero;
-11. You are able to learn any subject.
+11.You are able to learn any subject.
 
 THERE IS!!!!
