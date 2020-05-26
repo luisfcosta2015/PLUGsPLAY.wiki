@@ -1,4 +1,3 @@
-![STAGES](https://github.com/luisfcosta2015/PLUGsPLAY/blob/master/stages.jpeg)
 
 You can access information about the research proposal [here](https://docs.google.com/document/d/1ZYT4GUn3x-hSnVDxOyLkndOqqx9bmSUQDAsPa4tsgLU/edit?usp=sharing)
 
